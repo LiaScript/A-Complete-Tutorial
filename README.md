@@ -40,6 +40,7 @@ Ein Kurs öffnet sich im Browser über den Link „ansehen“; im [LiveEditor](h
 | 32 | Makros mit Parametern und Skripten | [ansehen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/32-makros-mit-parametern-und-skripten/README.md) · [Ordner](DE/32-makros-mit-parametern-und-skripten) |
 | 33 | Ein eigenes Template bauen | [ansehen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/33-ein-eigenes-template-bauen/README.md) · [Ordner](DE/33-ein-eigenes-template-bauen) |
 | 34 | Von GitHub holen und Änderungen abholen | [ansehen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/34-von-github-holen-und-aenderungen/README.md) · [Ordner](DE/34-von-github-holen-und-aenderungen) |
+| 35 | Nach GitHub hochladen | [ansehen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/35-nach-github-hochladen/README.md) · [Ordner](DE/35-nach-github-hochladen) |
 
 Ab Video 33 gibt es zusätzlich das Template **Omas Makros** (Ordner von Video 33).
 
