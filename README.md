@@ -10,6 +10,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @richtig: Lecker – genau! 🍎
 @fast: Fast! Schau noch einmal ins Rezept.
 import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/33-ein-eigenes-template-bauen/README.md
+import: https://raw.githubusercontent.com/LiaTemplates/CollaborativeDrawing/0.1.0/README.md
 -->
 
 # Omas Apfelkuchen
@@ -136,6 +137,10 @@ Kleine ~Geheimnisse~ Tipps, damit der Kuchen gelingt.
 
 @tipp(Lauwarm mit einem Klecks Sahne servieren.)
 
+@tipp(Etwas Zimt passt gut zu Äpfeln.)
+
+@tipp(Am nächsten Tag schmeckt er auch noch.)
+
 ### Der Teig
 
 @tipp(Butter und Eier rechtzeitig aus dem Kühlschrank nehmen.)
@@ -257,3 +262,9 @@ Wie viele Stücke schaffst du?
 [(1)] ein Stück
 [(2)] zwei Stücke
 [(3)] drei oder mehr
+
+## Wo schneidest du?
+
+Zeichne einen Schnitt durch den Kuchen.
+
+@[Collaborative.lines(640,360)](https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/de/bilder/Apple_cake.jpg)
