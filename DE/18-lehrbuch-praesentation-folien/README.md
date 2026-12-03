@@ -1,7 +1,7 @@
 <!--
 language: de
 narrator: Deutsch Female
-author: Jarvis
+author: André Dietrich
 comment: Omas versunkener Apfelkuchen – ein Kurs zum Mitbauen.
 mode: Presentation
 -->

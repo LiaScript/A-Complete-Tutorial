@@ -1,5 +1,5 @@
 <!--
-author: Jarvis
+author: André Dietrich
 version: 0.1.0
 language: de
 comment: Omas Makros – Tipps im Kasten und Rechnen mit Gramm.
