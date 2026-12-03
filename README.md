@@ -9,8 +9,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @ofen: 175 °C Umluft
 @richtig: Lecker – genau! 🍎
 @fast: Fast! Schau noch einmal ins Rezept.
-@tipp: <div style="background:#fff4e0;border-left:6px solid #e8a100;padding:8px 12px;border-radius:6px">👵 **Omas Tipp:** @0</div>
-@mal: <script format="number" localestyle="unit" unit="gram" unitdisplay="long">@0 * @1</script>
+import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/33-ein-eigenes-template-bauen/README.md
 -->
 
 # Omas Apfelkuchen
