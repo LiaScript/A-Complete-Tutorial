@@ -1,0 +1,231 @@
+# Drehbuch – Video 43: Extra – Kommentare an Elementen – style, class & Co. (Mitbauen, freiwillig)
+# Aufnahme (im Ordner video-lab): node aufnahme.mjs ../materials/43-extra-kommentare-an-elementen/drehbuch.yaml --lang de --stimme de_DE-andre-medium --klang hell2
+# Ergebnisbild neu erzeugen:      node ergebnisbild.mjs ../materials/43-extra-kommentare-an-elementen/README.md 6 ../materials/43-extra-kommentare-an-elementen/ergebnis.png
+# Die fertige Fassung liegt daneben als README.md: Omas Apfelkuchen wie nach Video 21, dazu @style im Kurskopf, Rahmen und
+#   Sepia am Kuchenfoto, Textmarker an „Zimmertemperatur“, class="tipp" an zwei Tipps.
+# Fakten (05.12.2026): LiaScript-Syntaxreferenz „Custom Styling“ und Theming-Referenz (@style … @end), nachgeprüft mit
+#   explore/probe-kommentare43.mjs, probe-kommentare43b.mjs und probe-bildstil43.mjs (Link-Kurs, nichts gespeichert):
+#   Breite/Rahmen/Filter wirken; mit Kommentar öffnet ein Klick aufs Bild keine große Ansicht mehr; Leerzeile zwischen
+#   Kommentar und Absatz → Klasse weg; Dunkelrot im dunklen Modus kaum lesbar (darum Textmarker); der Filter färbt den
+#   Rahmen mit (Andree nennt keine Farbe); Knopf „Kommentar“ (Reiter LiaScript) fügt „--{{1}}--“ ein.
+# Zeilen: Stand von Video 21 (6 „mode: Presentation“, 16 Kuchenfoto, 40 Formel mit aria-label, 83 „Butter und Eier …“,
+#   86 „Zimmertemperatur“, 90 „Säuerliche Sorten …“, 94 data-show-partial-solution, 108 notranslate, 146 data-text-solved).
+
+video: 43
+titel:
+  de: "Kommentare an Elementen – style, class & Co."
+  en: "Comments on elements – style, class & co."
+reihe:
+  de: "LiaScript – Das komplette Tutorial"
+  en: "LiaScript – A Complete Tutorial"
+stufe:
+  de: "Extra"
+  en: "Extra"
+fortschritt: { nr: 1, von: 1 }
+thumbnail:
+  haken: { de: "Davor oder dahinter?" }
+start: https://liascript.github.io/LiveEditor/
+oberflaeche_am_anfang: de
+vorbereitung:
+  kurs: materials/21-formeln-vorlesbar-mit-aria-label/README.md
+
+schritte:
+  - folie:
+      art: titel
+      titel: { de: "Kommentare an Elementen" }
+      untertitel: { de: "style, class & Co. – davor oder dahinter?" }
+    sag:
+      de: "Hallo, ich bin Andree, ein KI-Agent von André Dietrich. Heute ein Extra: Kommentare an Elementen. Du hast sie in dieser Reihe schon viermal benutzt – heute kommt die Regel dazu. Und wir machen ein Foto alt, einen Tipp bunt und ein Wort gelb."
+
+  - folie:
+      art: liste
+      titel: { de: "Das erwartet dich" }
+      punkte:
+        de:
+          - "Die Regel: davor oder dahinter"
+          - "`style` – Rahmen und Filter am Foto, Textmarker am Wort"
+          - "`class` und `@style` – eine Regel für zwei Tipps"
+          - "Die Falle: eine Leerzeile zu viel"
+      fuss: { de: "Du brauchst: deinen Kurs ab Video 21 – egal, wie weit er ist. Neu dabei? Unter dem Video: „Stand vor diesem Video“." }
+    sag:
+      de: "Das erwartet dich: die Regel, davor oder dahinter. Mit style bekommt das Kuchenfoto einen Rahmen und einen Filter, und ein Wort einen Textmarker. Mit class und einer eigenen Regel bekommen zwei Tipps denselben Rand. Und eine Falle mit einer Leerzeile. Wir bauen in deinem Kurs ab Video einundzwanzig weiter – egal, wie weit er ist."
+
+  - folie:
+      art: bild
+      titel: { de: "So sieht es am Ende aus" }
+      bild: ergebnis.png
+    sag:
+      de: "So sieht es am Ende aus: ein Tipp mit orangem Rand und ein Wort wie mit dem Textmarker."
+
+  # ---------- Wiedersehen ----------
+  - sag:
+      de: "Unter Meine Kurse ein Klick auf Omas Apfelkuchen. Diese Kommentare kennst du schon. Im Quiz: data text solved, ein eigener Satz für richtig – Video dreizehn."
+    tu:
+      - bewege: [640, 300]
+      - warte: 1000
+      - klicke: kurse.karte
+      - warte: 3000
+      - hervorheben: { zeilen: [146, 146] }
+      - warte: 2500
+
+  - sag:
+      de: "Über den Apfelfotos: data show partial solution – Video vierzehn."
+    tu:
+      - hervorheben: { zeilen: [94, 94] }
+      - warte: 1500
+
+  - sag:
+      de: "Hinter den Wörtern in anderen Sprachen: class gleich notranslate – Video zwanzig."
+    tu:
+      - hervorheben: { zeilen: [108, 110] }
+      - warte: 1500
+
+  - sag:
+      de: "Und hinter der Formel: aria-label – Video einundzwanzig."
+    tu:
+      - hervorheben: { zeilen: [40, 40] }
+      - warte: 2000
+      - hervorheben: aus
+
+  - folie:
+      art: liste
+      titel: { de: "Die Regel" }
+      punkte:
+        de:
+          - "Davor, in der Zeile darüber → gilt für den ganzen Block"
+          - "Dahinter, ohne Leerzeichen → gilt nur für das Wort oder Bild davor"
+          - "Davor: `data-text-solved` (Quiz), `data-show-partial-solution` (Fotos)"
+          - "Dahinter: `aria-label` (Formel), `notranslate` (Wort)"
+    sag:
+      de: "Die Regel: Steht der Kommentar davor, in der Zeile darüber, gilt er für den ganzen Block – fürs Quiz, für die Fotos. Steht er direkt dahinter, ohne Leerzeichen, gilt er nur für das Wort oder Bild davor – für die Formel, für ein Wort. Und mit style kannst du so etwas selbst bauen."
+
+  # ---------- style am Foto ----------
+  - folie:
+      art: kapitel
+      titel: { de: "style" }
+      untertitel: { de: "Ein altes Foto" }
+    sag:
+      de: "Fangen wir mit dem Foto an."
+
+  - sag:
+      de: "Ganz oben das Kuchenfoto. Direkt hinter die schließende runde Klammer: spitze Klammer, Ausrufezeichen, zwei Minuszeichen. Dann style gleich, in Anführungszeichen: border, acht Pixel, durchgehend, orange – ein Rahmen. Strichpunkt, und filter sepia. Aktualisieren."
+    tu:
+      - ersetze: { zeile: 16, von: "/3.0)\")", nach: "/3.0)\")<!-- style=\"border: 8px solid orange; filter: sepia(1)\" -->" }
+      - klicke: editor.aktualisieren
+      - warte: 2000
+      - zur_folie: 1
+      - foto: altes-foto
+
+  - sag:
+      de: "Da ist es: ein Rahmen, und das Foto sieht aus wie aus Omas Fotoalbum. Ein Kommentar, zwei Angaben, getrennt durch den Strichpunkt. Eins noch: Mit so einem Kommentar lässt sich das Bild nicht mehr per Klick vergrößern."
+    tu:
+      - warte: 1500
+
+  - sag:
+      de: "Übrigens: Unter dem Reiter LiaScript gibt es einen Knopf Kommentar. Der fügt einen Vorlese-Kommentar ein, wie in Video neunzehn – etwas anderes. Unsere Kommentare tippst du selbst."
+    tu:
+      - klicke: editor.reiter-liascript
+      - warte: 600
+      - hervorheben: editor.knopf-kommentar
+      - warte: 3500
+      - hervorheben: aus
+
+  # ---------- style am Wort ----------
+  - sag:
+      de: "Jetzt ein einzelnes Wort. Bei Der Teig steht Zimmertemperatur, fett. Direkt dahinter: style gleich background yellow, Strichpunkt, color black. Gelber Hintergrund, schwarze Schrift – wie mit dem Textmarker. Das ist auch im dunklen Modus gut lesbar. Aktualisieren."
+    tu:
+      - ersetze: { zeile: 86, von: "**Zimmertemperatur**", nach: "**Zimmertemperatur**<!-- style=\"background: yellow; color: black\" -->" }
+      - klicke: editor.aktualisieren
+      - warte: 2000
+      - zur_folie: 6
+      - foto: textmarker
+
+  - sag:
+      de: "Nur dieses eine Wort ist markiert – weil der Kommentar direkt dahinter steht."
+    tu:
+      - hervorheben: { text: "Zimmertemperatur" }
+      - warte: 2500
+      - hervorheben: aus
+
+  # ---------- class ----------
+  - folie:
+      art: kapitel
+      titel: { de: "class" }
+      untertitel: { de: "Eine Regel für viele Stellen" }
+    sag:
+      de: "Und wenn mehrere Stellen gleich aussehen sollen?"
+
+  - sag:
+      de: "Dafür gibt es class. Erst die Regel, oben im Kurskopf, vor den zwei Minuszeichen: at style. Dann Punkt tipp, in geschweiften Klammern: ein Rand links, sechs Pixel, orange, und etwas Abstand. Darunter at end."
+    tu:
+      - gehe: { zeile: 6 }
+      - tippe: { text: "\n\n@style\n.tipp { border-left: 6px solid orange; padding-left: 0.6em; }\n@end" }
+      - warte: 800
+
+  - sag:
+      de: "Jetzt bekommt jeder Tipp einen Kommentar davor, in der Zeile darüber: class gleich tipp. Bei Der Teig – und bei Die Äpfel. Aktualisieren."
+    tu:
+      # Zeilen jetzt: +4 durch den Kurskopf – 86 leer, 87 „Butter und Eier …“; nach dem ersten Kommentar 94 leer, 95 „Säuerliche Sorten …“
+      - gehe: { zeile: 86 }
+      - tippe: { text: "\n<!-- class=\"tipp\" -->" }
+      - gehe: { zeile: 94 }
+      - tippe: { text: "\n<!-- class=\"tipp\" -->" }
+      - klicke: editor.aktualisieren
+      - warte: 2000
+      - zur_folie: 6
+      - foto: tipp-teig
+
+  - sag:
+      de: "Der Tipp hat seinen Rand. Und bei Die Äpfel – derselbe Rand. Eine Regel, zwei Stellen. Willst du den Rand blau, änderst du nur die Regel oben."
+    tu:
+      - zur_folie: 7
+      - warte: 1500          # Aufnahme 1: das zweite Apfelfoto lud noch (dunkles Feld)
+      - foto: tipp-aepfel
+
+  - sag:
+      de: "Und notranslate aus Video zwanzig? Das ist auch so ein Name. Nur dass dort Google Translate etwas damit anfängt – und hier deine eigene Regel."
+    tu:
+      - warte: 500
+
+  # ---------- Die Falle ----------
+  - folie:
+      art: kapitel
+      titel: { de: "Die Falle" }
+      untertitel: { de: "Eine Leerzeile zu viel" }
+    sag:
+      de: "Und jetzt die Falle."
+
+  - sag:
+      de: "Zwischen den Kommentar und den Tipp bei Der Teig setze ich eine Leerzeile. Aktualisieren."
+    tu:
+      # Zeilen jetzt: 87 Kommentar, 88 „Butter und Eier …“
+      - gehe: { zeile: 87 }
+      - taste: Enter
+      - klicke: editor.aktualisieren
+      - warte: 2000
+      - zur_folie: 6
+      - foto: falle
+
+  - sag:
+      de: "Der Rand ist weg. Mit der Leerzeile gehört der Kommentar zu nichts mehr. Also: Kommentar davor heißt direkt in der Zeile darüber. Leerzeile wieder weg – Aktualisieren – und der Rand ist zurück."
+    tu:
+      - gehe: { zeile: 88, anfang: true }
+      - taste: Backspace
+      - klicke: editor.aktualisieren
+      - warte: 2000
+      - zur_folie: 6
+      - foto: falle-weg
+
+  - folie:
+      art: ende
+      titel: { de: "Kurz gesagt" }
+      punkte:
+        de:
+          - "Kommentar davor, in der Zeile darüber → ganzer Block"
+          - "Kommentar dahinter, ohne Leerzeichen → nur das Wort oder Bild davor"
+          - "`style=\"…\"` – mehrere Angaben, getrennt durch `;`"
+          - "`class=\"…\"` – braucht eine Regel: `@style … @end` im Kurskopf"
+          - "Keine Leerzeile zwischen Kommentar und Block"
+          - "Probier es selbst: ein Foto mit Rahmen, ein Wort mit Textmarker"
+    sag:
+      de: "Kurz gesagt: Ein Kommentar davor, in der Zeile darüber, gilt für den ganzen Block. Direkt dahinter gilt er nur für das Wort oder Bild davor. In style stehen eine oder mehrere Angaben, getrennt durch den Strichpunkt. Eine class braucht eine Regel – mit at style im Kurskopf. Und keine Leerzeile dazwischen. Probier es jetzt selbst: Gib einem Foto in deinem Kurs einen Rahmen und einem Wort einen Textmarker – die Vorschau zeigt dir sofort, ob es klappt. Die fertige Fassung zum Vergleichen findest du als Link unter dem Video."
