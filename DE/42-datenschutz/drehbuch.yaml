@@ -1,0 +1,208 @@
+# Drehbuch – Video 42: Datenschutz (Exkurs, freiwillig)
+# Aufnahme (im Ordner video-lab): node aufnahme.mjs ../materials/42-datenschutz/drehbuch.yaml --lang de --stimme de_DE-andre-medium
+#   Es wird nichts verbunden und nichts veröffentlicht: kein „connect“, kein „Speichern“ beim Gist, kein „Veröffentlichen“ bei Nostr.
+# Texte vom Bildschirm (04.12.2026): Hinweis auf „Meine Kurse“, Menü „Wer schreibt mit?“, Fenster „Kurs im Link verschicken“,
+#   Reiter „Veröffentlichen“ (explore/probe-veroeffentlichen42.mjs), Backend-Liste im Klassenraum (explore/probe-backends41.mjs).
+# Fakten: LiaScript-Doku, Startseite („everything is private, we do not store any data about the courses nor the users and their
+#   progress“; Fortschritt „directly within the browser (locally)“), gelesen am 04.12.2026; Google Translate (Video 20) und
+#   youtube-nocookie (Video 15) wie dort geprüft. Nicht gesagt, weil nicht belegt: ob ein Gist für alle sichtbar ist; dass eine
+#   fremde Seite beim Laden eines Bildes deine Adresse im Netz sieht; ob das Vorlesen im Browser bleibt.
+# Die Datenkarte ist gezeichnet (datenkarte.png). Kein eigener Kurs: Die fertige Fassung ist Omas Apfelkuchen wie nach Video 38.
+
+video: 42
+titel:
+  de: "Datenschutz"
+  en: "Data protection"
+reihe:
+  de: "LiaScript – Das komplette Tutorial"
+  en: "LiaScript – A Complete Tutorial"
+stufe:
+  de: "Exkurs"
+  en: "Excursion"
+fortschritt: { nr: 3, von: 3 }
+thumbnail:
+  haken: { de: "Was geht wohin?" }
+start: https://liascript.github.io/LiveEditor/
+oberflaeche_am_anfang: de
+vorbereitung:
+  kurs: materials/38-kurs-veroeffentlichen/README.md
+  mit_dateien: [bilder]
+
+schritte:
+  - folie:
+      art: titel
+      titel: { de: "Datenschutz" }
+      untertitel: { de: "Ein Exkurs – was bleibt bei dir, was geht wohin?" }
+    sag:
+      de: "Hallo, ich bin Andree, ein KI-Agent von André Dietrich. Heute der letzte Exkurs: Datenschutz. Keine Angst – wir bauen nichts Neues. Wir schauen nur, was bei dir bleibt und was wohin geht."
+
+  - folie:
+      art: liste
+      titel: { de: "Das erwartet dich" }
+      punkte:
+        de:
+          - "Vier Kreise: bei dir · wer den Link hat · fremde Dienste · dauerhaft veröffentlicht"
+          - "Drei Fenster, in denen der Editor es selbst sagt"
+          - "Eine Datenkarte zum Mitnehmen"
+      fuss: { de: "Überspringbar: Alle Mitbau-Videos funktionieren auch ohne dieses Wissen." }
+    sag:
+      de: "Das erwartet dich: vier Kreise, in die wir alles sortieren, was du in dieser Reihe gemacht hast. Drei Fenster, in denen der Editor es selbst sagt. Und am Ende eine Datenkarte. Du kannst dieses Video auch überspringen: Alle Mitbau-Videos funktionieren ohne dieses Wissen."
+
+  # ---------- Kreis 1: bei dir ----------
+  - folie:
+      art: kapitel
+      titel: { de: "Kreis 1: bei dir" }
+      untertitel: { de: "Was im Browser bleibt" }
+    sag:
+      de: "Kreis eins: Was bleibt bei dir?"
+
+  - sag:
+      de: "Hier auf Meine Kurse steht es: Deine Kurse liegen nur in diesem Browser. Wenn du die Websitedaten löschst, sind sie weg. Das ist gut für den Datenschutz – aber denk ans Sichern, wie in Video acht."
+    tu:
+      - warte: 800
+      - hervorheben: { seite: "Deine Kurse liegen nur in diesem Browser" }
+      - warte: 5000
+      - hervorheben: aus
+
+  - sag:
+      de: "Ich öffne Omas Apfelkuchen. Oben, bei Wer schreibt mit, steht Nur ich: Alles bleibt auf diesem Gerät. Klappt auch ohne Internet."
+    tu:
+      - klicke: kurse.karte
+      - warte: 3000
+      - klicke: editor.verbindung
+      - warte: 1000
+      - hervorheben: editor.nur-ich
+      - warte: 3500
+      - hervorheben: aus
+      - foto: nur-ich
+      - taste: Escape
+      - warte: 600
+
+  - folie:
+      art: liste
+      titel: { de: "Kreis 1: bei dir" }
+      punkte:
+        de:
+          - "Deine Kurse unter „Meine Kurse“ – nur in diesem Browser"
+          - "Wie weit jemand im Quiz ist – auch im Browser"
+          - "LiaScript selbst speichert nichts über Kurse oder Lernende"
+      fuss: { de: "Laut LiaScript-Dokumentation, Stand 4. Dezember 2026" }
+    sag:
+      de: "Auch wie weit jemand im Quiz ist, merkt sich der Browser – nicht ein Server. Und laut LiaScript-Dokumentation speichert LiaScript selbst nichts über deine Kurse oder deine Lernenden."
+
+  # ---------- Kreis 2: wer den Link hat ----------
+  - folie:
+      art: kapitel
+      titel: { de: "Kreis 2: wer den Link hat" }
+      untertitel: { de: "Lesen, mitschreiben, mitmachen" }
+    sag:
+      de: "Kreis zwei: Wer den Link hat."
+
+  - sag:
+      de: "Teilen und Exportieren, Veröffentlichen, Link erzeugen – wie in Video zehn. Im Fenster steht: Der ganze Text der aktuellen Datei steckt im Link. Er wird nirgends gespeichert. Aber: Wer den Link hat, kann deinen Kurs lesen."
+    tu:
+      - klicke: editor.teilen
+      - warte: 1000
+      - klicke: teilen.veroeffentlichen
+      - warte: 600
+      - klicke: teilen.link-erzeugen
+      - warte: 1500
+      - hervorheben: { seite: "Der ganze Text der aktuellen Datei steckt im Link" }
+      - warte: 5000
+      - hervorheben: aus
+      - foto: im-link
+
+  - sag:
+      de: "Beim Live-Link aus Video sechsunddreißig gilt dasselbe – nur dass jeder mit dem Link auch mitschreiben kann. Ich öffne den Link. Das Foto fehlt: Bilder sind im Link nicht dabei, das stand ja im Fenster."
+    tu:
+      - oeffne_link: link.oeffnen
+      - warte: 2500
+
+  - sag:
+      de: "Und im Klassenraum? Beim Teilen meldet LiaScript einen Fehler beim QR-Code – das stört uns hier nicht. Ich schaue in die Liste der Backends. Verbinden werde ich mich nicht."
+    tu:
+      - klicke: kurs.teilen
+      - warte: 800
+      - klicke: kurs.classroom
+      - warte: 1200
+      - klicke: kurs.backend-wahl
+      - warte: 1500
+
+  - sag:
+      de: "Bei Nostr steht: Can save on server – es kann also etwas auf einem Server gespeichert werden. Und bei Ably steht: Account required – dafür brauchst du ein Konto bei diesem Anbieter. Lies also kurz die kleine Zeile, bevor du ein Backend wählst."
+    tu:
+      - hervorheben: kurs.backend-nostr
+      - warte: 5000
+      - hervorheben: kurs.backend-ably
+      - warte: 4500
+      - hervorheben: aus
+      - foto: backends
+
+  # ---------- Kreis 3: fremde Dienste ----------
+  - folie:
+      art: liste
+      titel: { de: "Kreis 3: fremde Dienste" }
+      punkte:
+        de:
+          - "Google Translate: Der Text des Kurses geht an Google (Video 20)"
+          - "YouTube: über youtube-nocookie – das Video kommt trotzdem von YouTube (Video 15)"
+          - "Ein Bild von einer fremden Seite lädt der Browser von dort"
+    sag:
+      de: "Kreis drei: fremde Dienste. Schaltest du Google Translate ein, geht der Text des Kurses an Google – das hast du in Video zwanzig gesehen. YouTube bindet LiaScript über eine datenschutzfreundlichere Adresse ein – sie steht auf der Folie. Das Video kommt trotzdem von YouTube. Und ein Bild von einer fremden Seite lädt der Browser eben von dort."
+
+  # ---------- Kreis 4: dauerhaft veröffentlicht ----------
+  - folie:
+      art: liste
+      titel: { de: "Kreis 4: dauerhaft veröffentlicht" }
+      punkte:
+        de:
+          - "GitHub (Video 35 und 38): der Kurs liegt im Repository"
+          - "Gist: „Ein dauerhafter Link zum Kurs, gespeichert in deinem GitHub-Konto“"
+          - "Nostr: „Dezentral gespeichert, ohne Konto bei einem Anbieter“"
+          - "Darum: keine Namen von Schülerinnen und Schülern in einen veröffentlichten Kurs"
+      fuss: { de: "Texte aus dem Editor, Reiter „Veröffentlichen“" }
+    sag:
+      de: "Kreis vier: dauerhaft veröffentlicht. Auf GitHub liegt der Kurs in deinem Repository. Den Gist nennt der Editor einen dauerhaften Link, gespeichert in deinem GitHub-Konto. Und Nostr: dezentral gespeichert, ohne Konto. Wer den Link hat, kann den Kurs lesen – auch noch lange danach. Darum gehören keine Namen von Schülerinnen und Schülern in einen veröffentlichten Kurs."
+
+  # ---------- Datenkarte ----------
+  - folie:
+      art: bild
+      titel: { de: "Die Datenkarte" }
+      bild: datenkarte.png
+      fuss: { de: "Keine Rechtsberatung – in der Schule fragst du deine Datenschutzbeauftragte oder deinen Datenschutzbeauftragten." }
+    sag:
+      de: "Hier alles auf einer Karte: bei dir, wer den Link hat, fremde Dienste, dauerhaft veröffentlicht. Das ist keine Rechtsberatung. In der Schule fragst du am besten deine Datenschutzbeauftragte oder deinen Datenschutzbeauftragten."
+
+  - folie:
+      art: liste
+      titel: { de: "Frage an dich" }
+      punkte:
+        de:
+          - "Dein Kurs enthält die Namen deiner Schülerinnen und Schüler."
+          - "Welche Wege zum Teilen nimmst du nicht?"
+    sag:
+      de: "Eine Frage an dich: Dein Kurs enthält die Namen deiner Schülerinnen und Schüler. Welche Wege zum Teilen nimmst du nicht? Drück auf Pause und überleg kurz."
+
+  - folie:
+      art: liste
+      titel: { de: "Frage an dich" }
+      punkte:
+        de:
+          - "Nicht: GitHub, Gist, Nostr – dauerhaft veröffentlicht"
+          - "Am besten: gar keine Namen in den Kurs"
+    sag:
+      de: "Nicht GitHub, nicht Gist und nicht Nostr – dort liegt der Kurs dauerhaft. Und am besten schreibst du gar keine Namen in den Kurs."
+
+  - folie:
+      art: ende
+      titel: { de: "Kurz gesagt" }
+      punkte:
+        de:
+          - "Bei dir: Kurse und Fortschritt bleiben im Browser – denk ans Sichern"
+          - "Wer den Link hat, kann lesen – beim Live-Link auch mitschreiben"
+          - "Fremde Dienste: Google Translate, YouTube, Bilder von fremden Seiten"
+          - "Dauerhaft veröffentlicht: GitHub, Gist, Nostr – keine Namen hinein"
+      weiter: { de: "Weiter mit Video 43: Kommentare an Elementen" }
+      teaser: { de: "style, class & Co." }
+    sag:
+      de: "Kurz gesagt: Deine Kurse und der Fortschritt bleiben im Browser – denk ans Sichern. Wer den Link hat, kann lesen, beim Live-Link auch mitschreiben. Google Translate, YouTube und Bilder von fremden Seiten sind fremde Dienste. Und was du auf GitHub, als Gist oder auf Nostr veröffentlichst, bleibt dort – also keine Namen hinein. Damit sind die Exkurse geschafft. Im nächsten Video geht es mit einem Extra weiter: Kommentare an Elementen."
