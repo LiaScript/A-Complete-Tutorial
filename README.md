@@ -4,6 +4,8 @@ Die fertigen Kurse zur Videoreihe „LiaScript – Das komplette Tutorial“: Zu
 
 Ein Kurs öffnet sich im Browser über den Link „ansehen“; im [LiveEditor](https://liascript.github.io/LiveEditor/) holst du den aktuellen Stand mit „Neuer Kurs → GitHub-Repository“ und der Adresse `LiaScript/A-Complete-Tutorial#de` (Zweig `de`).
 
+**English version:** the same courses in English are in [EN](EN/README.md) – in the LiveEditor with `LiaScript/A-Complete-Tutorial#en` (branch `en`).
+
 | Video | Titel | Kurs |
 |---:|---|---|
 | 1 | Was ist LiaScript? Eine Quelle, viele Formen | [ansehen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/01-was-ist-liascript-eine-quelle/README.md) · [Ordner](DE/01-was-ist-liascript-eine-quelle) |

@@ -1,0 +1,40 @@
+<!--
+language: en
+narrator: UK English Female
+-->
+
+# Grandma's Apple Cake
+
+--{{0}}--
+Welcome! Today we're baking Grandma's apple cake.
+
+A sunken apple cake made from sponge batter.
+
+## Ingredients
+
+- 175 g butter
+- 175 g sugar
+- 4 eggs
+- 300 g flour
+- 3 tsp baking powder
+- 750 g apples
+
+## How to make it
+
+1. Beat the butter and sugar until fluffy, then stir in the eggs one at a time.
+2. Mix the flour and baking powder, stir them in and spread the batter in the tin.
+3. Quarter the apples, place them on top and bake in a fan oven at 175 °C for about 45 minutes.
+
+## Test your knowledge
+
+How many eggs go into the batter?
+
+[[4]]
+
+What goes into Grandma's apple cake?
+
+- [[ ]] pears
+- [[X]] apples
+- [[ ]] cherries
+- [[X]] butter
+- [[X]] eggs
