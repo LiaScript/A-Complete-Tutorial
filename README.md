@@ -135,6 +135,8 @@ A few little ~secrets~ tips for a perfect cake.
 
 1984\. That year Grandma baked this cake for the very first time.
 
+@tip(Serve lukewarm with a dollop of cream.)
+
 ### The batter
 
 @tip(Take the butter and eggs out of the fridge in good time.)
