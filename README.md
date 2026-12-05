@@ -10,6 +10,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @correct: Yummy – exactly right! 🍎
 @almost: Almost! Take another look at the recipe.
 import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/EN/33-ein-eigenes-template-bauen/README.md
+import: https://raw.githubusercontent.com/LiaTemplates/CollaborativeDrawing/0.1.0/README.md
 -->
 
 # Grandma's Apple Cake
@@ -136,6 +137,10 @@ A few little ~secrets~ tips for a perfect cake.
 
 @tip(Serve lukewarm with a dollop of cream.)
 
+@tip(A little cinnamon goes well with apples.)
+
+@tip(It still tastes good the next day.)
+
 ### The batter
 
 @tip(Take the butter and eggs out of the fridge in good time.)
@@ -257,3 +262,9 @@ How many slices can you manage?
 [(1)] one slice
 [(2)] two slices
 [(3)] three or more
+
+## Where do you cut?
+
+Draw a cut through the cake.
+
+@[Collaborative.lines(640,360)](https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/de/bilder/Apple_cake.jpg)
