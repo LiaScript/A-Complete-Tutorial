@@ -1,0 +1,57 @@
+# LiaScript – повний посібник
+
+Готові курси до серії відео «LiaScript – повний посібник»: до кожного відео є стан курсу **Бабусин яблучний пиріг** після цього відео – щоб порівняти, працювати далі або приєднатися посередині.
+
+Курс відкривається в браузері за посиланням «переглянути»; у [LiveEditor](https://liascript.github.io/LiveEditor/) актуальний стан можна отримати через «Новий курс → Репозиторій GitHub» за адресою `LiaScript/A-Complete-Tutorial#uk` (гілка `uk`).
+
+| Відео | Назва | Курс |
+|---:|---|---|
+| 1 | Що таке LiaScript? Одне джерело, багато форм | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/01-was-ist-liascript-eine-quelle/README.md) · [тека](01-was-ist-liascript-eine-quelle) |
+| 2 | Ваш перший тест | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/02-dein-erstes-quiz/README.md) · [тека](02-dein-erstes-quiz) |
+| 3 | Заголовки, абзаци й слайди | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/03-ueberschriften-absaetze-und-folien/README.md) · [тека](03-ueberschriften-absaetze-und-folien) |
+| 4 | Виділення тексту: жирний, курсив та інше | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/04-text-hervorheben-fett-kursiv-co/README.md) · [тека](04-text-hervorheben-fett-kursiv-co) |
+| 5 | Списки й таблиці | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/05-listen-und-tabellen/README.md) · [тека](05-listen-und-tabellen) |
+| 6 | Посилання й зображення | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/06-links-und-bilder/README.md) · [тека](06-links-und-bilder) |
+| 7 | Шапка курсу: мова, автор, голос | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/07-der-kurskopf-sprache-autor-stimme/README.md) · [тека](07-der-kurskopf-sprache-autor-stimme) |
+| 8 | Зберегти курс і відкрити знову | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/08-kurs-sichern-und-wieder-oeffnen/README.md) · [тека](08-kurs-sichern-und-wieder-oeffnen) |
+| 9 | Зберігати локально в Chrome, відкрити курс із теки або ZIP | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/09-lokal-speichern-in-chrome-kurs/README.md) · [тека](09-lokal-speichern-in-chrome-kurs) |
+| 10 | Поділитися курсом через посилання | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/10-kurs-per-link-teilen/README.md) · [тека](10-kurs-per-link-teilen) |
+| 11 | Типи тестів: вибір, пропуски, кілька відповідей | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/11-quiz-arten-auswahl-luecken-mehrfachauswahl/README.md) · [тека](11-quiz-arten-auswahl-luecken-mehrfachauswahl) |
+| 12 | Опитування | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/12-umfragen/README.md) · [тека](12-umfragen) |
+| 13 | Підказки, розв’язки й відгуки в тестах | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/13-hinweise-loesungen-und-rueckmeldungen-im/README.md) · [тека](13-hinweise-loesungen-und-rueckmeldungen-im) |
+| 14 | Зображення, галереї та підписи | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/14-bilder-galerien-und-bildunterschriften/README.md) · [тека](14-bilder-galerien-und-bildunterschriften) |
+| 15 | Аудіо, відео та YouTube | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/15-audio-video-und-youtube/README.md) · [тека](15-audio-video-und-youtube) |
+| 16 | Вбудовування (oEmbed) і які формати бувають | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/16-einbetten-oembed-und-welche-formate/README.md) · [тека](16-einbetten-oembed-und-welche-formate) |
+| 17 | Анімації: показуємо крок за кроком | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/17-animationen-schritt-fuer-schritt-einblenden/README.md) · [тека](17-animationen-schritt-fuer-schritt-einblenden) |
+| 18 | Підручник, презентація, слайди | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/18-lehrbuch-praesentation-folien/README.md) · [тека](18-lehrbuch-praesentation-folien) |
+| 19 | Читання вголос | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/19-vorlesen-lassen/README.md) · [тека](19-vorlesen-lassen) |
+| 20 | Мова й переклад із Google Translate | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/20-sprache-und-uebersetzen-mit-google/README.md) · [тека](20-sprache-und-uebersetzen-mit-google) |
+| 21 | Формули, озвучені через aria-label | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/21-formeln-vorlesbar-mit-aria-label/README.md) · [тека](21-formeln-vorlesbar-mit-aria-label) |
+| 22 | Виконуваний код на JavaScript | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/22-ausfuehrbarer-code-mit-javascript/README.md) · [тека](22-ausfuehrbarer-code-mit-javascript) |
+| 23 | Python у курсі | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/23-python-im-kurs/README.md) · [тека](23-python-im-kurs) |
+| 24 | Шаблони: знайти й підключити | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/24-templates-finden-und-einbinden/README.md) · [тека](24-templates-finden-und-einbinden) |
+| 25 | Проєкти з кількох файлів | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/25-projekte-mit-mehreren-dateien/README.md) · [тека](25-projekte-mit-mehreren-dateien) |
+| 26 | Сніпети: пишемо швидше | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/26-snippets-schneller-schreiben/README.md) · [тека](26-snippets-schneller-schreiben) |
+| 27 | Експорт у PDF і ePub | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/27-exportieren-pdf-und-epub/README.md) · [тека](27-exportieren-pdf-und-epub) |
+| 28 | Експорт: SCORM для навчальних платформ | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/28-exportieren-scorm-fuer-lernsysteme/README.md) · [тека](28-exportieren-scorm-fuer-lernsysteme) |
+| 29 | Скрипти в тексті: обчислення | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/29-skripte-im-text-rechnen/README.md) · [тека](29-skripte-im-text-rechnen) |
+| 30 | Поля введення: повзунок і вибір | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/30-eingaben-regler-und-auswahl/README.md) · [тека](30-eingaben-regler-und-auswahl) |
+| 31 | Пишемо власні макроси | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/31-eigene-makros-schreiben/README.md) · [тека](31-eigene-makros-schreiben) |
+| 32 | Макроси з параметрами та скриптами | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/32-makros-mit-parametern-und-skripten/README.md) · [тека](32-makros-mit-parametern-und-skripten) |
+| 33 | Будуємо власний шаблон | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/33-ein-eigenes-template-bauen/README.md) · [тека](33-ein-eigenes-template-bauen) |
+| 34 | Взяти курс із GitHub і отримати зміни | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/34-von-github-holen-und-aenderungen/README.md) · [тека](34-von-github-holen-und-aenderungen) |
+| 35 | Надіслати в GitHub | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/35-nach-github-hochladen/README.md) · [тека](35-nach-github-hochladen) |
+| 36 | Працюємо над курсом разом | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/36-gemeinsam-am-kurs-arbeiten/README.md) · [тека](36-gemeinsam-am-kurs-arbeiten) |
+| 37 | Класи: малюємо разом | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/37-klassenraeume-gemeinsam-zeichnen/README.md) · [тека](37-klassenraeume-gemeinsam-zeichnen) |
+| 38 | Опублікувати курс | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/38-kurs-veroeffentlichen/README.md) · [тека](38-kurs-veroeffentlichen) |
+| 39 | Фінал: як створено цю серію | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/39-finale-wie-diese-reihe-gemacht/README.md) · [тека](39-finale-wie-diese-reihe-gemacht) |
+| 40 | Зрозуміти Git і GitHub, створити обліковий запис | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/40-git-und-github-verstehen-konto/README.md) · [тека](40-git-und-github-verstehen-konto) |
+| 41 | WebRTC і WebSockets | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/41-webrtc-und-websockets/README.md) · [тека](41-webrtc-und-websockets) |
+| 42 | Захист даних | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/42-datenschutz/README.md) · [тека](42-datenschutz) |
+| 43 | Коментарі до елементів – style, class та інше | [переглянути](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/43-extra-kommentare-an-elementen/README.md) · [тека](43-extra-kommentare-an-elementen) |
+
+Починаючи з відео 33, є ще шаблон **Бабусині макроси** (тека відео 33).
+
+## Ліцензія
+
+Курси передано в суспільне надбання за [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Фото та медіа третіх осіб (наприклад, з Wikimedia Commons) зберігають свою ліцензію, яку вказано біля рисунка в курсі – див. [LICENSE](../LICENSE).
