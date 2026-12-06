@@ -10,6 +10,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @correct: Смачно – саме так! 🍎
 @almost: Майже! Загляньте ще раз у рецепт.
 import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/UK/33-ein-eigenes-template-bauen/README.md
+import: https://raw.githubusercontent.com/LiaTemplates/CollaborativeDrawing/0.1.0/README.md
 -->
 
 # Бабусин яблучний пиріг
@@ -136,6 +137,10 @@ First you mix the batter. And don't forget the oven!
 
 @tip(Подавайте теплим із ложкою вершків.)
 
+@tip(Дрібка кориці добре пасує до яблук.)
+
+@tip(Наступного дня він теж смачний.)
+
 ### Тісто
 
 @tip(Завчасно вийміть масло та яйця з холодильника.)
@@ -257,3 +262,9 @@ _Фото:_ [Sandstein](https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop
 [(1)] один шматок
 [(2)] два шматки
 [(3)] три або більше
+
+## Де ви розріжете?
+
+Намалюйте розріз через пиріг.
+
+@[Collaborative.lines(640,360)](https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/de/bilder/Apple_cake.jpg)
