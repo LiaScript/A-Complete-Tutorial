@@ -135,6 +135,8 @@ Väikesed ~saladused~ nõuanded, et kook õnnestuks.
 
 1984\. Sel aastal küpsetas vanaema seda kooki esimest korda.
 
+@tip(Serveeri leigelt koos lusikatäie vahukoorega.)
+
 ### Tainas
 
 @tip(Võta või ja munad aegsasti külmkapist välja.)
