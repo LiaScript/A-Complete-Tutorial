@@ -10,6 +10,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @correct: Maitsev – täpselt! 🍎
 @almost: Peaaegu! Vaata veel kord retsepti.
 import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/ET/33-ein-eigenes-template-bauen/README.md
+import: https://raw.githubusercontent.com/LiaTemplates/CollaborativeDrawing/0.1.0/README.md
 -->
 
 # Vanaema õunakook
@@ -136,6 +137,10 @@ Väikesed ~saladused~ nõuanded, et kook õnnestuks.
 
 @tip(Serveeri leigelt koos lusikatäie vahukoorega.)
 
+@tip(Natuke kaneeli sobib õuntega hästi.)
+
+@tip(Ka järgmisel päeval maitseb see hästi.)
+
 ### Tainas
 
 @tip(Võta või ja munad aegsasti külmkapist välja.)
@@ -257,3 +262,9 @@ Mitu tükki sa jaksad süüa?
 [(1)] üks tükk
 [(2)] kaks tükki
 [(3)] kolm või rohkem
+
+## Kust sa lõikad?
+
+Joonista lõige läbi koogi.
+
+@[Collaborative.lines(640,360)](https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/de/bilder/Apple_cake.jpg)
