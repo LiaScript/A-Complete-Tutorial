@@ -9,8 +9,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @oven: 175 °C pöördõhuga
 @correct: Maitsev – täpselt! 🍎
 @almost: Peaaegu! Vaata veel kord retsepti.
-@tip: <div style="background:#fff4e0;border-left:6px solid #e8a100;padding:8px 12px;border-radius:6px">👵 **Vanaema nõuanne:** @0</div>
-@times: <script format="number" localestyle="unit" unit="gram" unitdisplay="long">@0 * @1</script>
+import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/ET/33-ein-eigenes-template-bauen/README.md
 -->
 
 # Vanaema õunakook
