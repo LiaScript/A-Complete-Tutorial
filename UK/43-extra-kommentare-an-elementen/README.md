@@ -2,7 +2,7 @@
 language: uk
 narrator: Ukrainian Female
 author: André Dietrich
-comment: Бабусин яблучний пиріг – курс, який будуємо разом.
+comment: Курс, який будуємо разом.
 mode: Presentation
 
 @style
@@ -13,23 +13,23 @@ mode: Presentation
 # Бабусин яблучний пиріг
 
 --{{0}}--
-Ласкаво просимо! Сьогодні ми печемо бабусин яблучний пиріг. Смачної випічки!
+Вітаємо! Сьогодні печемо бабусин пиріг. Смачного!
 
-Яблучний пиріг із масляного тіста, у яке занурюються яблука. За рецептом із **[lecker.de](https://www.lecker.de/versunkener-apfelkuchen-nach-omas-rezept-30093.html)**.
+Пиріг із зануреними яблуками. Рецепт із **[lecker.de](https://www.lecker.de/versunkener-apfelkuchen-nach-omas-rezept-30093.html)**.
 
-![Круглий яблучний пиріг у формі для випікання, зверху викладені часточки яблук](https://commons.wikimedia.org/wiki/Special:FilePath/Apple_cake.JPG?width=500 "_Рисунок:_ Бабусин яблучний пиріг – фото: [Quasipodo](https://commons.wikimedia.org/wiki/File:Apple_cake.JPG), ліцензія [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)")<!-- style="border: 8px solid orange; filter: sepia(1)" -->
+![Круглий яблучний пиріг із часточками яблук](https://commons.wikimedia.org/wiki/Special:FilePath/Apple_cake.JPG?width=500 "_Рисунок:_ Бабусин пиріг – фото: [Quasipodo](https://commons.wikimedia.org/wiki/File:Apple_cake.JPG), ліцензія [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)")<!-- style="border: 8px solid orange; filter: sepia(1)" -->
 
-?[Apfelkuchen – послухайте німецькою](https://upload.wikimedia.org/wikipedia/commons/6/63/De-Apfelkuchen.ogg "Як це вимовляють німецькою – диктор: joni, CC BY-SA 3.0")
+?[Apfelkuchen німецькою](https://upload.wikimedia.org/wikipedia/commons/6/63/De-Apfelkuchen.ogg "Вимова – диктор: joni, CC BY-SA 3.0")
 
 ## Інгредієнти
 
-- 175 г вершкового масла
+- 175 г масла
 - 175 г цукру
 - 4 яйця
 - 300 г борошна
 - 3 ч. л. розпушувача
 - 750 г яблук
-  - найкраще кислуваті, наприклад Боскоп
+  - найкраще кислуваті, як Боскоп
 
 ### Кількості з першого погляду
 
@@ -41,69 +41,69 @@ mode: Presentation
 | Яблука | 750 |
 
     {{|>}}
-Пиріг має 12 шматків. У кожному шматку – $\frac{1}{12}$<!-- aria-label="одна дванадцята" --> яблук.
+Пиріг має 12 шматків, у кожному – $\frac{1}{12}$<!-- aria-label="одна дванадцята" --> яблук.
 
     {{|>}}
 $$
 \frac{750\,\text{g}}{12} \approx 62\,\text{g}
-$$<!-- aria-label="750 грамів поділити на 12 – це приблизно 62 грами" -->
+$$<!-- aria-label="750 грамів на 12 – це близько 62 грамів" -->
 
-У кафе: шматок коштує 3 \$, увесь пиріг – 30 \$.
+У кафе: шматок – 3 \$, пиріг – 30 \$.
 
 ## Як приготувати
 
     --{{0}}--
-Ось як спекти бабусин яблучний пиріг – крок за кроком.
+Рецепт крок за кроком.
 
     --{{1 UK English Male}}--
 First you mix the batter. And don't forget the oven!
 
     {{1-3}}
-Порада: уже зараз розігрійте духовку до 175 °C.
+Порада: вже розігрійте духовку до 175 °C.
 
     {{1}}
-1. Збийте масло з цукром до пишності, потім по одному вмішайте яйця.
+1. Збийте масло з цукром до пишності, вмішайте по одному яйця.
 
     --{{2}}--
 Потім додайте борошно й розпушувач.
 
     {{2}}
-2. Змішайте борошно з розпушувачем, вмішайте в масу й розподіліть тісто у формі.
+2. Змішайте борошно з розпушувачем, вмішайте й розкладіть тісто у формі.
 
     --{{3}}--
 Наостанок – яблука, і в духовку.
 
     {{3}}
-3. Розріжте яблука на четвертинки, викладіть зверху й випікайте приблизно 45 хвилин при 175 °C у режимі конвекції.
+3. Поріжте яблука четвертинками, викладіть зверху й печіть близько 45 хвилин при 175 °C з конвекцією.
 
 ## Бабусині поради
 
-Кілька маленьких ~секретів~ порад, щоб пиріг вдався.
+Кілька ~секретів~ порад, щоб пиріг вдався.
 
 1984\. Того року бабуся вперше спекла цей пиріг.
 
 ### Тісто
 
 <!-- class="tip" -->
-Завчасно вийміть масло та яйця з холодильника.
+Вийміть масло та яйця заздалегідь.
 
     {{|>}}
-Усі інгредієнти мають бути **кімнатної температури**<!-- style="background: yellow; color: black" -->, інакше тісто розшарується.
+Усе має бути **кімнатної температури**<!-- style="background: yellow; color: black" -->, інакше тісто розшарується.
 
 ### Яблука
 
 <!-- class="tip" -->
 Добре підходять кислуваті сорти, як-от _Боскоп_.
 
-Завдяки їхній кислинці пиріг **~~не~~** буде приторно солодким.
+З ними пиріг **~~не~~** буде приторним.
 
 <!-- data-show-partial-solution -->
 ![Яблуко](https://commons.wikimedia.org/wiki/Special:FilePath/Belle_de_Boskoop_apple.jpg?width=500 "Сорт: [[ Гренні Сміт | (Боскоп) | Ельстар ]]")
 ![Два яблука в кошику](https://commons.wikimedia.org/wiki/Special:FilePath/Apfel_032_Elstar_%28fcm%29.jpg?width=500 "Сорт: [[ Гренні Сміт | Боскоп | (Ельстар) ]]")
 ![Яблуко](https://commons.wikimedia.org/wiki/Special:FilePath/One_Green_Apple.jpg?width=500 "Сорт: [[ (Гренні Сміт) | Боскоп | Ельстар ]]")
 [[?]] Гренні Сміт – яскраво-зелений.
-[[?]] Ельстар переважно червоний, трохи з жовтим.
-[[?]] Боскоп зеленуватий із червонуватим відтінком.
+[[?]] Ельстар червоний із жовтим.
+[[?]] Боскоп зеленуватий із рум’янцем.
 
 _Фото:_ [Sandstein](https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop_apple.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) · [Frank C. Müller](https://commons.wikimedia.org/wiki/File:Apfel_032_Elstar_%28fcm%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · [Donguk Kang](https://commons.wikimedia.org/wiki/File:One_Green_Apple.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
@@ -117,9 +117,9 @@ _Фото:_ [Sandstein](https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop
 
 ### Для перегляду
 
-!?[Збір яблук у Південному Тіролі](https://commons.wikimedia.org/wiki/Special:FilePath/Apple_harvest_in_South_Tyrol_2015_video.webm "Збір яблук у Південному Тіролі – Marsupium, CC0")
+!?[Збір яблук](https://commons.wikimedia.org/wiki/Special:FilePath/Apple_harvest_in_South_Tyrol_2015_video.webm "Відео: Marsupium, CC0")
 
-!?[Суп з літерами – рецепт як курс LiaScript (німецькою)](https://www.youtube.com/watch?v=EfCugmwbGe8)
+!?[Суп з літерами (німецькою)](https://www.youtube.com/watch?v=EfCugmwbGe8)
 
 ### Спробуйте самі
 
@@ -133,7 +133,7 @@ _Фото:_ [Sandstein](https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop
 
 [[4]]
 
-Що входить до бабусиного яблучного пирога?
+Що входить до бабусиного пирога?
 
 - [[ ]] груші
 - [[X]] яблука
@@ -147,26 +147,26 @@ _Фото:_ [Sandstein](https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop
 
 ### Ще більше запитань
 
-Які яблука найкраще підходять для бабусиного пирога?
+Які яблука найкращі для пирога?
 
-<!-- data-text-solved="Смачно – саме так! 🍎" data-text-failed="Майже! Загляньте ще раз у рецепт." -->
+<!-- data-text-solved="Смачно – саме так! 🍎" data-text-failed="Майже! Гляньте в рецепт." -->
 - [( )] солодкі
 - [(X)] кислуваті
 - [( )] якомога м’якші
 [[?]] Подивіться на сторінці «Яблука».
 ***
-Кислуваті яблука, як-от _Боскоп_: завдяки їхній кислинці пиріг не буде приторно солодким.
+Кислуваті яблука, як-от _Боскоп_: з ними пиріг не буде приторним.
 ***
 
 За якої температури печеться пиріг?
 
 [[ 150 °C | ( 175 °C ) | 200 °C ]]
 
-Масло з цукром збивають до [[пишності]], яблука [[ розрізають навпіл | (ріжуть на четвертинки) | натирають ]].
+Масло з цукром збивають до [[пишності]], яблука [[ ріжуть навпіл | (ріжуть на четвертинки) | труть ]].
 
 ## Ваша думка
 
-Ви вже пекли бабусин яблучний пиріг?
+Ви вже пекли цей пиріг?
 
 - [(yes)] Так, уже спечено
 - [(soon)] Скоро спечу
