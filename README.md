@@ -10,6 +10,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/Lia-ChemLab/0.4.0/README.
 @correct: Miam – exactement ! 🍎
 @almost: Presque ! Regardez encore une fois la recette.
 import: https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/FR/33-ein-eigenes-template-bauen/README.md
+import: https://raw.githubusercontent.com/LiaTemplates/CollaborativeDrawing/0.1.0/README.md
 -->
 
 # Gâteau aux pommes de Mamie
@@ -136,6 +137,10 @@ De petits ~secrets~ conseils pour réussir le gâteau.
 
 @tip(Servir tiède avec une cuillerée de crème.)
 
+@tip(Un peu de cannelle va bien avec les pommes.)
+
+@tip(Il est encore bon le lendemain.)
+
 ### La pâte
 
 @tip(Sortir le beurre et les œufs du réfrigérateur à temps.)
@@ -257,3 +262,9 @@ Combien de parts pouvez-vous manger ?
 [(1)] une part
 [(2)] deux parts
 [(3)] trois ou plus
+
+## Où coupez-vous ?
+
+Dessinez une coupe à travers le gâteau.
+
+@[Collaborative.lines(640,360)](https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/de/bilder/Apple_cake.jpg)
