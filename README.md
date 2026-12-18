@@ -135,6 +135,8 @@ De petits ~secrets~ conseils pour réussir le gâteau.
 
 1984\. Cette année-là, Mamie a fait ce gâteau pour la toute première fois.
 
+@tip(Servir tiède avec une cuillerée de crème.)
+
 ### La pâte
 
 @tip(Sortir le beurre et les œufs du réfrigérateur à temps.)
