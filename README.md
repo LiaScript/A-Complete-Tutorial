@@ -10,6 +10,8 @@ Ein Kurs öffnet sich im Browser über den Link „ansehen“; im [LiveEditor](h
 
 **Eestikeelne versioon:** samad kursused eesti keeles – kaustas [ET](ET/README.md), LiveEditoris aadressiga `LiaScript/A-Complete-Tutorial#et` (haru `et`).
 
+**Version française :** les mêmes cours en français – dans [FR](FR/README.md), dans le LiveEditor avec `LiaScript/A-Complete-Tutorial#fr` (branche `fr`).
+
 | Video | Titel | Kurs |
 |---:|---|---|
 | 1 | Was ist LiaScript? Eine Quelle, viele Formen | [ansehen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaScript/A-Complete-Tutorial/main/DE/01-was-ist-liascript-eine-quelle/README.md) · [Ordner](DE/01-was-ist-liascript-eine-quelle) |

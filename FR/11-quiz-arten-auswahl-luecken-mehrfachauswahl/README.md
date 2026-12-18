@@ -1,0 +1,90 @@
+<!--
+language: fr
+narrator: French Female
+author: André Dietrich
+comment: Le gâteau aux pommes de Mamie – un cours à construire pas à pas.
+-->
+
+# Gâteau aux pommes de Mamie
+
+--{{0}}--
+Bienvenue ! Aujourd'hui, nous préparons le gâteau aux pommes de Mamie. Bonne pâtisserie !
+
+Un gâteau moelleux où s'enfoncent les pommes. D'après une recette de **[lecker.de](https://www.lecker.de/versunkener-apfelkuchen-nach-omas-rezept-30093.html)**.
+
+![Un gâteau aux pommes rond dans son moule, couvert de quartiers de pomme](https://commons.wikimedia.org/wiki/Special:FilePath/Apple_cake.JPG?width=500 "_Illustration :_ Le gâteau aux pommes de Mamie – photo : [Quasipodo](https://commons.wikimedia.org/wiki/File:Apple_cake.JPG), licence [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)")
+
+## Ingrédients
+
+- 175 g de beurre
+- 175 g de sucre
+- 4 œufs
+- 300 g de farine
+- 3 c. à café de levure chimique
+- 750 g de pommes
+  - de préférence acidulées, par exemple la Boskoop
+
+### Les quantités en un coup d'œil
+
+| Ingrédient | Grammes |
+|---|---:|
+| Beurre | 175 |
+| Sucre | 175 |
+| Farine | 300 |
+| Pommes | 750 |
+
+## Préparation
+
+1. Battre le beurre et le sucre jusqu'à ce que le mélange mousse, puis ajouter les œufs un à un.
+2. Mélanger la farine et la levure, les incorporer et verser la pâte dans le moule.
+3. Couper les pommes en quatre, les poser dessus et cuire à 175 °C (chaleur tournante) environ 45 minutes.
+
+## Les conseils de Mamie
+
+De petits ~secrets~ conseils pour réussir le gâteau.
+
+1984\. Cette année-là, Mamie a fait ce gâteau pour la toute première fois.
+
+### La pâte
+
+Sortir le beurre et les œufs du réfrigérateur à temps.
+
+Tous les ingrédients doivent être à **température ambiante**, sinon la pâte tranche.
+
+### Les pommes
+
+Les variétés acidulées comme la _Boskoop_ conviennent bien.
+
+Grâce à leur acidité, le gâteau n'est **~~pas~~** trop sucré.
+
+## Testez vos connaissances
+
+Combien d'œufs faut-il pour la pâte ?
+
+[[4]]
+
+Que faut-il pour le gâteau aux pommes de Mamie ?
+
+- [[ ]] des poires
+- [[X]] des pommes
+- [[ ]] des cerises
+- [[X]] du beurre
+- [[X]] des œufs
+
+Combien de minutes le gâteau cuit-il ?
+
+[[45]]
+
+### Encore des questions
+
+Quelles pommes conviennent le mieux au gâteau de Mamie ?
+
+- [( )] les sucrées
+- [(X)] les acidulées
+- [( )] les plus molles possible
+
+À combien de degrés le gâteau cuit-il ?
+
+[[ 150 °C | ( 175 °C ) | 200 °C ]]
+
+On bat le beurre et le sucre jusqu'à ce que le mélange soit [[mousseux]], les pommes sont [[ coupées en deux | (coupées en quatre) | râpées ]].

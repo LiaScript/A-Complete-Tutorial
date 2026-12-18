@@ -1,0 +1,68 @@
+<!--
+language: fr
+narrator: French Female
+-->
+
+# Gâteau aux pommes de Mamie
+
+--{{0}}--
+Bienvenue ! Aujourd'hui, nous préparons le gâteau aux pommes de Mamie.
+
+Un gâteau moelleux où s'enfoncent les pommes.
+
+## Ingrédients
+
+- 175 g de beurre
+- 175 g de sucre
+- 4 œufs
+- 300 g de farine
+- 3 c. à café de levure chimique
+- 750 g de pommes
+  - de préférence acidulées, par exemple la Boskoop
+
+### Les quantités en un coup d'œil
+
+| Ingrédient | Grammes |
+|---|---:|
+| Beurre | 175 |
+| Sucre | 175 |
+| Farine | 300 |
+| Pommes | 750 |
+
+## Préparation
+
+1. Battre le beurre et le sucre jusqu'à ce que le mélange mousse, puis ajouter les œufs un à un.
+2. Mélanger la farine et la levure, les incorporer et verser la pâte dans le moule.
+3. Couper les pommes en quatre, les poser dessus et cuire à 175 °C (chaleur tournante) environ 45 minutes.
+
+## Les conseils de Mamie
+
+De petits ~secrets~ conseils pour réussir le gâteau.
+
+1984\. Cette année-là, Mamie a fait ce gâteau pour la toute première fois.
+
+### La pâte
+
+Sortir le beurre et les œufs du réfrigérateur à temps.
+
+Tous les ingrédients doivent être à **température ambiante**, sinon la pâte tranche.
+
+### Les pommes
+
+Les variétés acidulées comme la _Boskoop_ conviennent bien.
+
+Grâce à leur acidité, le gâteau n'est **~~pas~~** trop sucré.
+
+## Testez vos connaissances
+
+Combien d'œufs faut-il pour la pâte ?
+
+[[4]]
+
+Que faut-il pour le gâteau aux pommes de Mamie ?
+
+- [[ ]] des poires
+- [[X]] des pommes
+- [[ ]] des cerises
+- [[X]] du beurre
+- [[X]] des œufs
